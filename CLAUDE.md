@@ -10,11 +10,17 @@ Project rules and decisions for anyone (human or Claude) working on this repo. F
 ## Frozen terminology — do not relitigate
 - **"Leak" is permanently banned**, everywhere (site copy, meta/OG tags, JSON-LD, filenames, UTM params, form fields, and all internal `_business-plan/` docs). Use **"Bottleneck"** / **"Bottlenecked"**.
 - Product name is **"Operations Audit"**, not "Leak Audit". The page is `operations-audit.html`.
-- Primary CTA verb is **"Book an Operations Audit"** (not "Request"), always paired with the microcopy: "We will confirm your exact slot manually on WhatsApp."
+- Primary CTA verb is **"Book an Operations Audit"** (not "Request"). As of Dec 2026 the CTA points to the Calendly link (see F22 below), paired with microcopy: "Pick your slot on Calendly — it's confirmed instantly." WhatsApp is the secondary fallback link, not the primary booking mechanic.
 
 ## Other frozen decisions (see MasterFile for full detail)
-- **F22**: Operations Audit fee is ₹9,999 flat, no exceptions, refundable in full if no meaningful bottleneck is found. Only concession: clients 1–5 may pay after reading the report rather than before.
-- **F23**: No personal name anywhere on the site.
+- **F22** (rewritten — price display and booking flow, Dec 2026): No price is shown anywhere on the site for the Operations Audit or Strategy Bench — not in hero copy, pricing blurbs, FAQ schema, or Terms-of-Service marketing copy (the actual Terms page's legal/refund figures are a separate decision, not yet revisited). Booking flow sitewide: primary CTA is the Calendly link (`https://calendly.com/erp-varsha/30min` — temporary, no dedicated MY AI Work email yet; swap when one exists), which confirms the slot instantly; WhatsApp is a secondary "message us first" fallback, not the booking mechanism. A secure Razorpay payment link (text-only, per the existing no-embedded-button rule below) is sent only after the slot is confirmed. If the session is attended and no meaningful bottleneck is found, the audit fee is refunded in full. **If the booked slot is missed, the fee is forfeited (non-refundable)** — this is new and intentional: respects the owner's time, not a pricing tactic. Historical concession (clients 1–5 may pay after reading the report rather than before) still stands, unaffected by the price no longer being displayed.
+- **F23**: No personal name anywhere on the site. The owner-story/photo section on the homepage stays (strong trust copy), signed only as "— Founder, MY AI Work" — never a name.
+- **F29** (new, Dec 2026): **Strategy Bench** is a second core offering alongside the Operations Audit — a brainstorming partnership, not a packaged deliverable. Scope boundaries, frozen:
+  - No execution, ever — not by the owner, not by any specialist. The output is a structured, AI-built model/path; running it stays with the client.
+  - No tax advisory, no M&A transaction work, advertised or implied, ever.
+  - The deliverable type is never pre-listed (no "brand/website/presentation/systems" menu) — it's open-ended, defined per conversation.
+  - The specialist network ("Mentor Bench") is signaled, never rostered: no names, no photos, no public team page, no bookable menu. Shown only as a discreet strip of broad fields (e.g. "Finance & Structuring · Legal · Turnaround · F&B & Hospitality · Industry Operators · Cross-Border"). They are independent, successful people pulled in at the owner's discretion for a specific conversation — never described as staff, employees, or paid-to-use.
+  - Core brand line, used near the top of the Strategy Bench page: "it never remains a verbal discussion" — every engagement ends in something AI actually builds, on paper.
 - **F27**: Company is **MY AI Work**; primary domain is **myaiwork.in**.
 - **F28**: Palette stays forest green/cream/coral.
 - Audit is always **2 hours** — never "20 minutes" in an audit context.
